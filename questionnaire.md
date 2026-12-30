@@ -78,9 +78,15 @@ Write each as: **page or feature | what's on it and what a user can do | tech us
 2. Non-technical learnings (communication, teamwork, planning):How to do teamwork while working on a project.
 3. A challenge that taught me something, and what I would do differently:Organization of folders are importanrt. Creating Project structure at first is better than building files one top of another.
 
+### B6. Mentors
+- Frontend Mentor: Amit Gorai
+- Backend Mentor: Rajdeep Ghosh & Sayan Dey
+
 ---
 
 # Project: Zen Health Marketing Site
+
+**Live link:** https://zenhealth.io
 
 ### B1. Overview
 1. What is the project, and what problem does it solve? This is the Marketing Site for the Zen Health Platform where all the products under Zen Health is showcased. It is used for marketing purposes.
@@ -144,6 +150,10 @@ Connected funnel comparison, a mobile mockup, and a ₹99 report with 50% revenu
 1. Technical skills, tools or concepts I learnt on this project:Learnt Next js for faster routing and easy folder structure without having to create separte routes for each page.Learnt how to make modern design layout and Tailwind CSS for faster development and bettr UI/UX for users having a smoothless experience.
 2. Non-technical learnings (communication, teamwork, planning):Learnt how to communicate with others of other department when their work is dependnent on mine as well so that i can ensure minimum depenedcy at each time.
 3. A challenge that taught me something, and what I would do differently:responsiveness issue occurs at modern website where heavy CSS are used. So responsive is checked every single time alonog with development for ensuring consistency.
+
+### B6. Mentors
+- Frontend Mentor: Amit Gorai
+- Backend Mentor: Rajdeep Ghosh & Sayan Dey
 
 ---
 
@@ -269,9 +279,15 @@ E. Games and senior care
 2. Non-technical learnings (communication, teamwork, planning):How to plan building different portals so that the end to end workflow is proper and works acordingly.
 3. A challenge that taught me something, and what I would do differently:Always thik from user point of view so that every questioned are answered and user does not feel lost and user can find everything necessary. Hence, necessary plan should be made before start making the frontend so that it feels seamles and no unnecesary hastle of steps which are not required from users.
 
+### B6. Mentors
+- Frontend Mentor: Amit Gorai
+- Backend Mentor: Rajdeep Ghosh & Sayan Dey
+
 ---
 
 # Project: RevMaxx Voice AI/AI Scribe Marketing Website
+
+**Live link:** https://revmaxx.online
 
 ### B1. Overview
 1. What is the project, and what problem does it solve?The marketing website for revmaxx Voice AI, a healthcare AI product, built with Next.js 16, React 19 and Tailwind CSS v4.
@@ -377,9 +393,15 @@ K. Mobile and Usability
 2. Non-technical learnings (communication, teamwork, planning):Learnt how to plan before making anything so that later the chances of errors are reduced to a great extent.
 3. A challenge that taught me something, and what I would do differently:Learnt to always use a refernce for making a website and not making something not knowing what is happeing. First build a structure and then keep on modifying it to a better product look, making sure user experience is good.
 
+### B6. Mentors
+- Frontend Mentor: Amit Gorai
+- Backend Mentor: Rajdeep Ghosh & Sayan Dey
+
 ---
 
 # Project: RevMaxx Voice AI (Product Platform)
+
+**Product link (staging):** https://staging.app.revmaxx.online/
 
 ### B1. Overview
 1. What is the project, and what problem does it solve?RevMaxx AI Voice is a voice AI platform for Indian businesses, where AI agents answer and make phone calls. For clinics, it works as an AI Receptionist.
@@ -465,7 +487,7 @@ A.Labels
     3.[EXTENDED]: I added to existing work
     4.[REFINED]: a smaller change or fix
 B.Dashboard
-    1.[REBUILT] Voice AI dashboard: KPI cards for Total Calls, Leads captured, Appointments booked and Revenue from leads, all following the date range. You added a Call Activity chart (hourly, daily or weekly), a voice agents table and a Recent calls table. (52ffc47, 4f49d67, 10100bf)
+    1.[REBUILT] Voice AI dashboard: KPI cards for Total Calls, Leads captured, Appointments booked and Revenue from leads, all following the date range. I added a Call Activity chart (hourly, daily or weekly), a voice agents table and a Recent calls table. (52ffc47, 4f49d67, 10100bf)
     2.[NEW] Sample data layer: date-based numbers that stayed consistent across Dashboard, Leads, Revenue and Analytics. The team later replaced it with database data.
 C.Navigation
     1.[EXTENDED] Sidebar and routes: renamed "Channels" to "Build" and "Contacts" to "Leads", and added Appointments, Revenue, Phone Numbers and Campaigns.
@@ -480,13 +502,13 @@ D.Leads
     6.[NEW] Revenue page: KPI cards, a revenue chart, breakdowns by lead, agent and source, pagination and lead details. (4f49d67, 34461a2)
     Appointments
     7.[NEW] Appointments page: status filters, appointment table, status actions and pagination. (d11e147, 8793aca)
-    8.[EXTENDED your own] Visit workflow: "Start Patient Visit" and patient profile actions, with status changes kept while moving between pages. The team later rewrote the table, keeping "Start Patient Visit", and added Google Calendar. (7a737e2, e6527c5)
+    8.[EXTENDED my own] Visit workflow: "Start Patient Visit" and patient profile actions, with status changes kept while moving between pages. The team later rewrote the table, keeping "Start Patient Visit", and added Google Calendar. (7a737e2, e6527c5)
     9.[REFINED] Changed the "Booked by" name to RevMaxx. (001603f) 
 E.Revenue
     1.[NEW] Revenue page: KPI cards, a revenue chart, breakdowns by lead, agent and source, pagination and lead details. (4f49d67, 34461a2)
 F.Appointments
     1.[NEW] Appointments page: status filters, appointment table, status actions and pagination. (d11e147, 8793aca)
-    2.[EXTENDED your own] Visit workflow: "Start Patient Visit" and patient profile actions, with status changes kept while moving between pages. The team later rewrote the table, keeping "Start Patient Visit", and added Google Calendar. (7a737e2, e6527c5)
+    2.[EXTENDED my own] Visit workflow: "Start Patient Visit" and patient profile actions, with status changes kept while moving between pages. The team later rewrote the table, keeping "Start Patient Visit", and added Google Calendar. (7a737e2, e6527c5)
     3.[REFINED] Changed the "Booked by" name to RevMaxx. (001603f)
 Campaigns
     1.[NEW] Campaigns page: KPI cards, status and agent filters, progress bars, pause, resume and delete, and a details window.
@@ -529,9 +551,15 @@ Resolved merge conflicts in the sidebar, routes and styles
 2. Non-technical learnings (communication, teamwork, planning):Learnt how to solve problems by breaking them into smaller parts and then solving the individual parts separately.
 3. A challenge that taught me something, and what I would do differently:Always the third part service first before using them in the system so that it no error appears .
 
+### B6. Mentors
+- Frontend Mentor: Amit Gorai
+- Backend Mentor: Rajdeep Ghosh & Sayan Dey
+
 ---
 
 # Project: RevMaxx AI Scribe (Product Platform)
+
+**Product link (staging):** https://staging.app.revmaxx.online/
 
 ### B1. Overview
 1. What is the project, and what problem does it solve?RevMaxx AI Scribe turns the audio of a doctor's consultation into a structured clinical note. The doctor records or uploads the consultation, and the Scribe writes the note in English in SOAP format (Subjective, Objective, Assessment and Plan).
@@ -627,26 +655,26 @@ C.Population Insights (currently switched off, using sample data)
     4.[NEW] Supporting parts: sample patient data, risk level badges and score bars.
     5.[REFINED] Easier to use: added a "Needs Attention" panel, moved filters to the table, gave the chart its own time window and value labels, and removed the export, sort and model data sections. (bec86aa)
     6.[REFINED] Simplified: removed the "How predictions are made" section, made disease cards non-clickable and set the default to both sexes. (82d097c)  
-D.Health Outlook (teammate's feature that you redesigned; currently switched off)
+D.Health Outlook (teammate's feature that I redesigned; currently switched off)
     1.[REBUILT] Risk chance display: replaced rows of people icons with donut charts comparing this patient with people in general.
     2.[REFINED] Layout: consistent section styling, clearer evidence with "raises" or "lowers the chance" labels and a neutral confidence bar.
     3.[NEW] Info tooltip: replaced plain browser tooltips. It works by hover, keyboard and click.
-    4.[REMOVED] The "information found" meter and missing-information hint. (items 10 to 13: f1431f2)
+    4.[REMOVED] The "information found" meter and missing-information hint. (f1431f2)
 E.Visit screen and prescription
     1.[REMOVED] A duplicate "Print Rx" button from the visit header. (f1431f2)
-    2.[EXTENDED] Themed dropdowns: note template, patient sex and microphone selection, using your dropdown component. (7f80bdb)
+    2.[EXTENDED] Themed dropdowns: note template, patient sex and microphone selection, using my dropdown component. (7f80bdb)
     3.[REFINED] Prescription editing: fields stay in place when you edit, and text boxes resize to fit their content. (02187d9)
 F.Admin panel (pages built by a teammate)
     1.[EXTENDED] Scribe analytics: cards for notes generated, notes per clinic, billed amount and consultation duration now follow the date range. (bf128e1)
     2.[EXTENDED] Admin dashboard: note and revenue figures follow the date range, ready for backend data. The team later connected real data. (d681202)
-    3.[REFINED] Changed the sample price per note to ₹30. The project rules give the real charge as ₹15, so don't describe this as a pricing change. (bf128e1)
+    3.[REFINED] Changed the sample price per note to ₹30. This was only sample data; the real charge is ₹15, so it was not a pricing change. (bf128e1)
     4.[REFINED] Fixed the font so it looks the same on every computer. (13733c6)
 G.Shared screens (used by Scribe and the wider platform)
     1.[REFINED] Fixed a mismatch where the product switch showed one product and the screen showed another. (f91d6ac)
     2.[REFINED] Aligned the table headers on the Branches and Team pages. (d09308a)
 H.Other
     1.Resolved merge conflicts, including in the visit screen.
-    2.[TESTED] Checked that a sample consultation recording filled the prescription fields. This has no commit. 
+    2.[TESTED] Checked that a sample consultation recording filled the prescription fields. This was testing only, so it has no commit. 
 
 ### B4. Project wrap-up
 1. What is unfinished or not working, and why?NA
@@ -657,6 +685,11 @@ H.Other
 1. Technical skills, tools or concepts I learnt on this project:Learnt how to use mp3 files and use them to show in the ui/ux so that ai can proxess them and convert into SOAP notes. Learnt how to build the interface for the patients where they can see all the prescription details and also learnt to include the download button so that data can be downloaded in any format.Learnt to show data  in graphical format and how to structure sideabr options so that all the necessary options are present. Learnt about ICD-10 and CPT codes and how are they importantin medical fields.
 2. Non-technical learnings (communication, teamwork, planning):Learnt about how teamwork is important in order to ensure smooth channel of work so that nobody's work is sabotaged.
 3. A challenge that taught me something, and what I would do differently:I found the audio for patient was not working as well as live data not showing. So i would check the network tab by inspecting the page to find the real state whetehr real data is called or not backend is connected or not and in what format thingsa are being rendered inside the platform.
+
+### B6. Mentors
+- Frontend Mentor: Amit Gorai
+- Backend Mentor: Rajdeep Ghosh & Sayan Dey
+
 ---
 
 # Project: AstroPe
@@ -856,13 +889,19 @@ D. Across the project
 3. What did you hand over, and to whom?NA
 
 ### B5. What I learnt
-1. Technical skills, tools or concepts I learnt on this project:
-2. Non-technical learnings (communication, teamwork, planning):
-3. A challenge that taught me something, and what I would do differently:
+1. Technical skills, tools or concepts I learnt on this project:Learnt to make interactive AI Chat window with audio and visual interactions while tackling different scenatrios. Learnt to use Sarvam AI calls to the frontend to show data as messages sent by AI in the Chat window. Learnt to make intercative professional while labelled website according to the customized options provided by the user in one portal so that the reflection is seen on another portal where the white labelled website structure is in action.
+2. Non-technical learnings (communication, teamwork, planning):Learnt to do planning about User requirements and what are the options users might need to make their experience in using the app more imerssive to make them feel conected to the app.
+3. A challenge that taught me something, and what I would do differently:Found it difficult to maitain error-free code base due to migrations. Hence always tried to update the databse to point to the current db migrations so that no error happens.
+
+### B6. Mentors
+- Frontend Mentor: Amit Gorai
+- Backend Mentor: Rajdeep Ghosh & Sayan Dey
 
 ---
 
 # Project: Keizer Technologies Marketing Site
+
+**Live link:** https://keizertechnologies.com/
 
 ### B1. Overview
 1. What is the project, and what problem does it solve?This project is the marketing website for Keizer Technologies (keizertechnologies.com). The company's legal name is Climora AI Technologies Private Limited.
@@ -875,7 +914,7 @@ Beauty and wellness, such as clinics, salons and skincare brands
 Real estate
 Digital businesses
 
-Your internal team
+Our internal team
 
 Sales or leadership: receives the calls booked through Calendly, and will receive form enquiries once the form is connected.
 Site owner and developers: maintain the content and code.
@@ -932,9 +971,9 @@ app/  (pages)  ──uses──►  components/  (sections, menus, buttons)
 Write each as: **page or feature | what's on it and what a user can do | tech used | yours or shared | status**. One or two lines each, however small: features, pages, APIs, database changes, integrations, authentication, scripts, bug fixes, refactoring, UI changes, testing, deployment, configuration, documentation, research, proofs of concept, demos, code reviews, helping others.
 
 A.Labels
-    Built: created by you
-    Rebuilt: existed before, and you rewrote or redesigned it
-    Extended: existed before, and you added to it
+    Built: created by me
+    Rebuilt: existed before, and I rewrote or redesigned it
+    Extended: existed before, and I added to it
     Changed: a smaller edit
     Hid / Removed: taken out of view
 B. Design system and shared code (18 Nov, d2d7969)
@@ -949,16 +988,16 @@ C. Navigation and routing
     1.Menu configuration and dropdown (Built): one config file (nav-config.ts) and an animated dropdown panel.
     2.Header, mobile menu and footer (Rebuilt): the header shrinks on scroll, shows scroll progress and closes menus with Escape. The mobile menu locks page scrolling.
     3.Redirect middleware (Built, middleware.ts): handles hidden pages with temporary redirects.
-    4.Feature switches (Built, lib/site-config.ts): hide or restore sections without deleting code. You added more for the RCM overview (544c913) and Insights articles (6bd81b1).
+    4.Feature switches (Built, lib/site-config.ts): hide or restore sections without deleting code. I added more for the RCM overview (544c913) and Insights articles (6bd81b1).
     5.Permanent redirects and sitemap (Extended): kept old addresses working after renames.
 D. Pages and features
     1.Privacy Policy and Terms of Service (Rebuilt, 18–19 Nov): a shared legal layout with a sticky page index, numbered sections, the legal text and one file for company details.
     2.KeizerRx page (Built): hero, journey and science sections, an image slot with placeholders, and a report carousel with arrows, dots and keyboard support.
     3.RADV audit page (Rebuilt): split into intro, workflow, engine, defense and outcomes sections.
     4.Speed to Lead page (Rebuilt): new intro and automation sections.
-    5.About page (Rebuilt): new intro and company sections. You later removed the security section and changed a background (d1578bf).
+    5.About page (Rebuilt): new intro and company sections. I later removed the security section and changed a background (d1578bf).
     6.Home, Solutions and Medical Coding pages (Rebuilt / Changed): layout and heading updates, and a looping hero video that stays off for reduced-motion users.
-    7.Product rename and hidden content (Changed / Hid): GlowRx became KeizerRx at that time. You hid the Longevity content, Solutions hub, leadership section and announcement bar, and updated the company details.    
+    7.Product rename and hidden content (Changed / Hid): GlowRx became KeizerRx at that time. I hid the Longevity content, Solutions hub, leadership section and announcement bar, and updated the company details.    
 E. Preparing for launch (19–25 Nov)
     1.Insights page (Rebuilt, 6bd81b1): new hero banner, with article pages hidden.
     2.Contact page design (Rebuilt, 12d829b): new hero and layout. This was design work, not email sending.
@@ -971,7 +1010,7 @@ F. December updates
     3.Menu wording (Changed, d8290e1): "Medical call answering" became "AI call answering".
     4.Calendly booking (Extended, 14 Dec, 0402df4): the header, mobile menu and home page consultation buttons now open Calendly. The footer link became "Contact Us".
     5.Legal page refresh (Extended, 15 Dec, 74d8899): added all current products and services, Google Analytics, Calendly, email delivery and service data handling, with a new date.
-    6.Merge (7219857): combined your work with the latest GitHub changes. The changes it brought in are not your contribution.
+    6.Merge (7219857): combined my work with the latest GitHub changes. The changes it brought in are not my contribution.
 
 ### B4. Project wrap-up
 1. What is unfinished or not working, and why?NA
@@ -979,9 +1018,13 @@ F. December updates
 3. What did you hand over, and to whom?NA
 
 ### B5. What I learnt
-1. Technical skills, tools or concepts I learnt on this project:
-2. Non-technical learnings (communication, teamwork, planning):
-3. A challenge that taught me something, and what I would do differently:
+1. Technical skills, tools or concepts I learnt on this project:Learnt to use WebGL and interactive Mockups matching the layout and theme of the Website. Learnt to use Claude Code for handling the Git Commands so that the chances of causing errors and merge conflicts to the main branch is reduced.
+2. Non-technical learnings (communication, teamwork, planning):Learnt to do teamwork with other members for minimizing the chances of conflicts in choices so that decisions can be taken proactively.
+3. A challenge that taught me something, and what I would do differently:Found it difficult to develop the Website product from scratch. Hence, creating a documentation file for every roadmap helped to always keep the work in track and also the coding agent has full context of the site being built, so the chances of going out of bounds by the coding Agents are reduced to a great extent.
+
+### B6. Mentors
+- Frontend Mentor: Amit Gorai
+- Backend Mentor: Rajdeep Ghosh & Sayan Dey
 
 ---
 
@@ -1134,9 +1177,13 @@ H. Documentation
 3. What did you hand over, and to whom?NA
 
 ### B5. What I learnt
-1. Technical skills, tools or concepts I learnt on this project:
-2. Non-technical learnings (communication, teamwork, planning):
-3. A challenge that taught me something, and what I would do differently:
+1. Technical skills, tools or concepts I learnt on this project:Learnt how multiple portals are connected to each other and transfering the information sent. Learnt to make the UI/UX consitent by defining the CSS varibales globally in the app.css and theme.css for the reusability of the css properties without having to create te properties from scratch.
+2. Non-technical learnings (communication, teamwork, planning):Learnt planning all the details by creating documentation for each portals so that the track can be kept by the coding agents.
+3. A challenge that taught me something, and what I would do differently:Found it difficult to open the Docker enviorment for running the app. Hence creating a local PostgreSql Databse was the solution for running the platform. So in the developemnt phase, the datas are stored on the local database. Hence, this made it easier for continuing development without having to install Docker File .
+
+### B6. Mentors
+- Frontend Mentor: Amit Gorai
+- Backend Mentor: Rajdeep Ghosh & Sayan Dey
 
 ---
 
@@ -1223,11 +1270,11 @@ Added multi-file/multi-note batch upload as an explicit, documented exception to
 8. Home dashboard, activity charts and admin audit trail — Built / Extended
 Reworked components/activity/charts.tsx into a themeable Recharts-based set of accessible charts (animated, with hidden data tables for screen readers); extended the admin activity page and built the admin-team-member-page.tsx and admin-audit-page.tsx (organization-wide audit trail, filterable by coder and event type, paginated); extended the mock API (lib/api/mock/index.ts) and contracts to back all of this.
 
-9. Integrated a teammate's "result page" split into the review flow — Integration, not authorship
+9. Integrated a teammate's "result page" split into the review flow — Integration only, not written by me
 Merged in (resolving the conflicts myself) a report/analysis-view feature (analysis-report-view.tsx, diagnosis-card.tsx, chart-sheet.tsx, etc.) that originated on a colleague's branch — I did not author that feature's code, only merged and reconciled it against my own changes.
 
 10. Coder-platform scope cleanup — Simplified
-Trimmed the coder-facing home dashboard and notes dashboard back down after the admin-side build-out, keeping the coder experience unaffected by admin features (per your own "don't touch the coder platform" rule later in the project).
+Trimmed the coder-facing home dashboard and notes dashboard back down after the admin-side build-out, keeping the coder experience unaffected by admin features (following the "don't touch the coder platform" rule I set later in the project).
 
 11. Real first-time sign-up onboarding flow — Built
 Replaced the standalone admin onboarding wizard with a true first-time-signup flow (signup-onboarding-page.tsx, 5 steps: Profile → Branding → Team → Policy → Launch) reusing the existing branding/policy pages in an embedded mode; added onSkip/skipLabel to the shared step-nav; added debounced auto-save/auto-publish to branding and policy steps so the manual Save/Publish/"Confirm preferences" buttons could be removed; replaced the "Send test email" and "Go-live requirements" sections with a "Review your details" summary panel.
@@ -1245,7 +1292,7 @@ Added persistMockStore()/restoreMockStore() so the mock API's in-memory state su
 Three-way role branch in the app header: OWNER gets an avatar linking to the admin profile, PLATFORM_ADMIN gets a static name block, CODER gets a link to their own profile — merged together from two independently built features during the final git merge (see #16).
 
 16. Resolved the main merge conflict — Resolved
-When pulling main brought in a teammate's unrelated feature work (an E/M-level engine, CPT CLI, Docker removal, and a generic "set your own display name" page — none of which I built or am claiming here), I resolved all 4 conflicting files plus one file the auto-merge left semantically broken: merged the two header implementations in app-shell.tsx, reconciled home-dashboard.tsx's duplicate greeting logic, adopted the incoming coder-platform version of note-detail-page.tsx wholesale (per your instruction), and resolved a same-filename collision in profile-page.tsx by renaming my admin org-profile page to admin-profile-page.tsx so both features could coexist, then fixed the resulting duplicate import/dead route in router.tsx. Verified with a clean tsc -b, oxlint, and a full vitest run (361/364 passing, same 3 pre-existing unrelated failures).
+When pulling main brought in a teammate's unrelated feature work (an E/M-level engine, CPT CLI, Docker removal, and a generic "set your own display name" page — none of which I built or am claiming here), I resolved all 4 conflicting files plus one file the auto-merge left semantically broken: merged the two header implementations in app-shell.tsx, reconciled home-dashboard.tsx's duplicate greeting logic, adopted the incoming coder-platform version of note-detail-page.tsx wholesale (as I had decided), and resolved a same-filename collision in profile-page.tsx by renaming my admin org-profile page to admin-profile-page.tsx so both features could coexist, then fixed the resulting duplicate import/dead route in router.tsx. Verified with a clean tsc -b, oxlint, and a full vitest run (361/364 passing, same 3 pre-existing unrelated failures).
 
 ### B4. Project wrap-up
 1. What is unfinished or not working, and why?NA
@@ -1253,9 +1300,13 @@ When pulling main brought in a teammate's unrelated feature work (an E/M-level e
 3. What did you hand over, and to whom?NA
 
 ### B5. What I learnt
-1. Technical skills, tools or concepts I learnt on this project:
-2. Non-technical learnings (communication, teamwork, planning):
-3. A challenge that taught me something, and what I would do differently:
+1. Technical skills, tools or concepts I learnt on this project:Learnt using Project documentation and reference for building the interfaces. Learnt how to use skills in Claude Code for maximizing producticvity and matching the refernce styles and the details mentioned in the refernce.
+2. Non-technical learnings (communication, teamwork, planning):Learnt how to do effective planning before building anything and always look for refernce as inspiration.
+3. A challenge that taught me something, and what I would do differently:Sometimes I found it difficult to remeber whether there are changes or not in the codebase. Therefore, I always pulled the latest code from the man branch or the any branch me and any other person are working, so that the codebase is always updated .
+
+### B6. Mentors
+- Frontend Mentor: Amit Gorai
+- Backend Mentor: Rajdeep Ghosh & Sayan Dey
 
 ---
 
@@ -1264,17 +1315,17 @@ When pulling main brought in a teammate's unrelated feature work (an E/M-level e
 ### B1. Overview
 1. What is the project, and what problem does it solve?Zen Health Protocol helps plan clinical trials, mainly by writing the study protocol and estimating whether the trial can recruit enough patients.
 The problem: a protocol is long, has to follow regulatory standards (ICH M11), and is slow to write. A poor choice, such as eligibility rules that are too strict, often shows up only after recruitment stalls.
-2. Who uses it (users, clients, internal teams)?The repos don't name any clients or include a clear user description, so this is my inference from the features:
+2. Who uses it (users, clients, internal teams)?No clients are named in the project, so based on its features, my understanding of the users is:
 
 User	What they'd use it for
 Trial sponsors or CROs (contract research organisations): medical writers, clinical operations	Writing protocols, compliance and feasibility reports
 Recruitment or site coordinators	Patients, screening, outreach
 Patients	The public screening form
-Your own admins	A separate admin panel (the server config has settings for it)
+Our own admins	A separate admin panel (the server config has settings for it)
 3. What state was it in when you joined? Did it exist, or did you start it?It was made inittially to a demo stage, then i started on making the platform with more features necessary for the proper working.
 4. When did you work on it?After the initial platform structure was made with previous existing UI/UX and theme.
 5. Team members, and who handled what:NA
-6. Your overall responsibility:Modify the platform to incorporate the necessary features required for patient matching and using Monte Carlo Simulation in the background.
+6. Your overall responsibility:Modify the platform to incorporate the necessary features in frotnend required for showcasing result after patient matching and using Monte Carlo Simulation in the background.
 
 ### B2. Technical picture
 1. Tech stack (frontend, backend, database, hosting, third-party services, tools):
@@ -1282,7 +1333,7 @@ Frontend:React 19, TypeScript, Vite, React Router, Tailwind 4, Radix/shadcn comp
 Backend:Node.js, TypeScript, Express 5, Drizzle ORM, Zod
 AI service:Python, FastAPI, Uvicorn, NumPy and SciPy, NetworkX
 Database:PostgreSQL on Neon. The AI service keeps its search index in local files (pgvector is optional)
-Hosting:Frontend goes to Azure Web App through GitHub Actions on push to main. I found no deployment setup for the backend or AI service
+Hosting:Frontend goes to Azure Web App through GitHub Actions on push to main. I am not aware of a deployment setup for the backend or AI service
 Third-party services:WorkOS (login), Azure OpenAI (AI service), a separate "SOAP" AI service (protocol parsing, eligibility, screening forms, email text), SMTP email, an email open/click tracking service
 Tools:Biome (lint and format), Husky, Drizzle Kit (database migrations), pytest, npm and pnpm
 2. Main parts of the system and how they connect: User's browser
@@ -1298,7 +1349,7 @@ Tools:Biome (lint and format), Husky, Drizzle Kit (database migrations), pytest,
       '---> FastAPI AI service (:8100, API key)
                  '---> Azure OpenAI
                  The browser only talks to the Express API, never directly to the AI services.
-The API also serves a separate admin panel (/admin, not one of these three repos) and an external API (/api/v1, protected by API key).
+The API also serves a separate admin panel (/admin, outside the three repositories I described) and an external API (/api/v1, protected by API key).
 3. Folder or module structure, as far as you remember:
 zen-health-protocol-client/
   main.tsx, AppRoutes.tsx   entry point and page routes
@@ -1399,9 +1450,13 @@ API helpers for cookie-based requests and uploads, plus a development proxy.
 3. What did you hand over, and to whom?NA
 
 ### B5. What I learnt
-1. Technical skills, tools or concepts I learnt on this project:
-2. Non-technical learnings (communication, teamwork, planning):
-3. A challenge that taught me something, and what I would do differently:
+1. Technical skills, tools or concepts I learnt on this project:Learnt about using Neon Databse for storing the data on the server and displaying the data on the tables in the frontend through an API call.
+2. Non-technical learnings (communication, teamwork, planning):Learnt how to increase productiveness by division of work and solving the problems according to the priority heirarchy.
+3. A challenge that taught me something, and what I would do differently:Found it difficult to debug on live server. Hence I used mock datas during development phase to always know how the interface with look like, so that during production envioremnt, the chance of errors are reduced.
+
+### B6. Mentors
+- Frontend Mentor: Amit Gorai
+- Backend Mentor: Rajdeep Ghosh & Sayan Dey
 
 ---
 
@@ -1523,9 +1578,13 @@ G. Earlier work, later replaced
 3. What did you hand over, and to whom?NA
 
 ### B5. What I learnt
-1. Technical skills, tools or concepts I learnt on this project:
-2. Non-technical learnings (communication, teamwork, planning):
-3. A challenge that taught me something, and what I would do differently:
+1. Technical skills, tools or concepts I learnt on this project:Learnt to use Shadcn components and use refernce designer templates to craete visually stunning websites layouts. 
+2. Non-technical learnings (communication, teamwork, planning):Learnt to plan beforehand using reference websites to see how other companies in the market using the strategies and try to use them as a foundation layer before building.
+3. A challenge that taught me something, and what I would do differently:Sometimes the websites are not trustworthy. So I always checked the credbility of the refernce websites before using them as a refernce.
+
+### B6. Mentors
+- Frontend Mentor: Amit Gorai
+- Backend Mentor: Rajdeep Ghosh & Sayan Dey
 
 ---
 
